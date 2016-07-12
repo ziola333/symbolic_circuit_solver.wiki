@@ -1,5 +1,3 @@
-# Startup & Solving
-
 Short note will be here
 
 * [Running SCS scipt](startup-and-solving#running-scs-script)
