@@ -2,7 +2,7 @@ Welcome to the Symbolic Circuit Solver (SCS) wiki!
 
 # User guide
 1. [Overview](Overview)
-2. [Startup & solving](Startup-&-Solving)
+2. [Startup & Solving](Startup-&-Solving)
 3. [Input netlist](Input-netlist)
 4. [Elements](Elements)
 5. [Sources](Sources)
