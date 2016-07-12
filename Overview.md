@@ -1,4 +1,4 @@
-# Overview
+
 * [Introduction] (overview#introduction)
 * [Features](overview#features)
 * [Script Flow](overview#script-flow)
