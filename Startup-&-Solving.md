@@ -4,7 +4,13 @@ Short note will be here
 * [Command line options](startup-and-solving#command-line-options)
 
 # Running SCS script
-Here we will describe how to run this script
+The script is runned from the terminal.
+
+Script usage:
+scs.py [-h] -i I [-o O] [-v]
 
 # Command-line Options
-Here we will describe command-line options
+ * -h, --help show help message and exit
+ * -i input file
+ * -o output files name, on default name from input file before prefix will be used
+ * -v verbose mode - displays output warning and errors onto standard output
