@@ -1,10 +1,9 @@
-Short note will be here
+The script is runned from the terminal.
 
 * [Running SCS scipt](startup-and-solving#running-scs-script)
 * [Command line options](startup-and-solving#command-line-options)
 
 # Running SCS script
-The script is runned from the terminal.
 
 Script usage:
 scs.py [-h] -i I [-o O] [-v]
