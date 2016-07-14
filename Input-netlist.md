@@ -22,6 +22,7 @@ From the line_header we derive whether the line is a command or element definiti
 .subckt is a command that defines new subcircuit. All the elements and defintions enclosed in lines between .subckt and .ends will be part of new subcircuit. Subcircuits definitions could be nested.
 
 Syntax:
+
 .subckt port0 [port1 ...] subckt_name [param_name0 = param_value0 ...]
 
 Last positional parameter is the name of the subcircuit, which must be unique. Rest of positional parameters are port net names. Named parameters are parameters used by subcircuit with their default values. While instatiating the subcircuit, one can reasign new value to the parameter or leave it on default value, by ommiting that parameter name in subinstance definition.
