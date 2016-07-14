@@ -1,4 +1,4 @@
-Short description
+Describes the input netlist file.
 
 * [File Guidelines](Input-netlist#file-guidelines)
 * [General single line syntax](Input-netlist#general-single-line-syntax)
